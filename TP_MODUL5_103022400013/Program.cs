@@ -16,6 +16,8 @@ class Program
         string namaPraktikan = "Ezra"; 
         halo.SapaUser(namaPraktikan);
 
+        DataGeneric<string> dataNIM = new DataGeneric<string>("103022400013"); 
+        dataNIM.PrintData();
     }
 }
 public class DataGeneric<T>
