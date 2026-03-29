@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\TP_MODUL5_103022400013\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CFD85A9-584F-4E42-9A24-34C3E60266A6}|TP_MODUL5_103022400013\\TP_MODUL5_103022400013.csproj|c:\\users\\lenovo\\source\\repos\\tp_modul5_103022400013\\tp_modul5_103022400013\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CFD85A9-584F-4E42-9A24-34C3E60266A6}|TP_MODUL5_103022400013\\TP_MODUL5_103022400013.csproj|solutionrelative:tp_modul5_103022400013\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TP_MODUL5_103022400013\\TP_MODUL5_103022400013\\Program.cs",
+              "RelativeDocumentMoniker": "TP_MODUL5_103022400013\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TP_MODUL5_103022400013\\TP_MODUL5_103022400013\\Program.cs*",
+              "RelativeToolTip": "TP_MODUL5_103022400013\\Program.cs*",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T21:35:49.775Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
